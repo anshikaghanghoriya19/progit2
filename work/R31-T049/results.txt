@@ -1,5 +1,5 @@
 P1-P7 each have a step in the setup example
-fixture: A=ed15407e1d0a36aae779d1ce37e662475f96b5a1 B=e9b6649e82276110ce76501be0eee505343ac44b C=4e93e9cfecfdc636992676b45684852ea9fb15fb
+fixture: A=e31082945d7602d91e17be8512dbfe9c3ad21746 B=71ac2ee9114ae476031cb8a6fa30e49582b1c230 C=ed2e244bb6518dcc6a38296ad948ee89386552a1
 P5 local user.name
   expected: 'Course Student'
   actual:   'Course Student'
@@ -10,14 +10,14 @@ current fixture branch
   expected: 'main'
   actual:   'main'
 topic points at B
-  expected: 'e9b6649e82276110ce76501be0eee505343ac44b'
-  actual:   'e9b6649e82276110ce76501be0eee505343ac44b'
+  expected: '71ac2ee9114ae476031cb8a6fa30e49582b1c230'
+  actual:   '71ac2ee9114ae476031cb8a6fa30e49582b1c230'
 main points at C
-  expected: '4e93e9cfecfdc636992676b45684852ea9fb15fb'
-  actual:   '4e93e9cfecfdc636992676b45684852ea9fb15fb'
+  expected: 'ed2e244bb6518dcc6a38296ad948ee89386552a1'
+  actual:   'ed2e244bb6518dcc6a38296ad948ee89386552a1'
 history is C, B, A
-  expected: ['4e93e9cfecfdc636992676b45684852ea9fb15fb', 'e9b6649e82276110ce76501be0eee505343ac44b', 'ed15407e1d0a36aae779d1ce37e662475f96b5a1']
-  actual:   ['4e93e9cfecfdc636992676b45684852ea9fb15fb', 'e9b6649e82276110ce76501be0eee505343ac44b', 'ed15407e1d0a36aae779d1ce37e662475f96b5a1']
+  expected: ['ed2e244bb6518dcc6a38296ad948ee89386552a1', '71ac2ee9114ae476031cb8a6fa30e49582b1c230', 'e31082945d7602d91e17be8512dbfe9c3ad21746']
+  actual:   ['ed2e244bb6518dcc6a38296ad948ee89386552a1', '71ac2ee9114ae476031cb8a6fa30e49582b1c230', 'e31082945d7602d91e17be8512dbfe9c3ad21746']
 P7 nothing staged
   expected: ''
   actual:   ''
