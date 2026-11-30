@@ -1,10 +1,10 @@
-inputs: url=file:///tmp/tmpz5sloctw/server.git A=4ab2e88234882f94e4774c790b21fc395db140fe B=8124b04aa6fac848cc3c29e71fe83158b0ca806a C=ec4cabed7b4c3ca385d05e6f25af7fbdead5dfd7
+inputs: url=file:///tmp/tmp6m_quho4/server.git A=e108598c7ca30a9574d37293a63f5f710b87c6f0 B=a8e2fbdb8ff0d9eb424148ddb9dc907ae801ab94 C=8eaa2701eb508fbea0239ef3f55f4fd4ddfe4890
 default fetch refspec
   expected: '+refs/heads/*:refs/remotes/origin/*'
   actual:   '+refs/heads/*:refs/remotes/origin/*'
 server has main at C
-  expected: 'ec4cabed7b4c3ca385d05e6f25af7fbdead5dfd7\trefs/heads/main\n'
-  actual:   'ec4cabed7b4c3ca385d05e6f25af7fbdead5dfd7\trefs/heads/main\n'
+  expected: '8eaa2701eb508fbea0239ef3f55f4fd4ddfe4890\trefs/heads/main\n'
+  actual:   '8eaa2701eb508fbea0239ef3f55f4fd4ddfe4890\trefs/heads/main\n'
 before fetch: tracking ref missing (show-ref status)
   expected: 1
   actual:   1
@@ -16,14 +16,14 @@ after fetch: tracking ref exists (show-ref status)
   expected: 0
   actual:   0
 after fetch: origin/main is C
-  expected: 'ec4cabed7b4c3ca385d05e6f25af7fbdead5dfd7'
-  actual:   'ec4cabed7b4c3ca385d05e6f25af7fbdead5dfd7'
+  expected: '8eaa2701eb508fbea0239ef3f55f4fd4ddfe4890'
+  actual:   '8eaa2701eb508fbea0239ef3f55f4fd4ddfe4890'
 after fetch: origin/topic is B
-  expected: '8124b04aa6fac848cc3c29e71fe83158b0ca806a'
-  actual:   '8124b04aa6fac848cc3c29e71fe83158b0ca806a'
+  expected: 'a8e2fbdb8ff0d9eb424148ddb9dc907ae801ab94'
+  actual:   'a8e2fbdb8ff0d9eb424148ddb9dc907ae801ab94'
 after fetch: same git log succeeds with C, B, A
-  expected: ['ec4cabed7b4c3ca385d05e6f25af7fbdead5dfd7', '8124b04aa6fac848cc3c29e71fe83158b0ca806a', '4ab2e88234882f94e4774c790b21fc395db140fe']
-  actual:   ['ec4cabed7b4c3ca385d05e6f25af7fbdead5dfd7', '8124b04aa6fac848cc3c29e71fe83158b0ca806a', '4ab2e88234882f94e4774c790b21fc395db140fe']
+  expected: ['8eaa2701eb508fbea0239ef3f55f4fd4ddfe4890', 'a8e2fbdb8ff0d9eb424148ddb9dc907ae801ab94', 'e108598c7ca30a9574d37293a63f5f710b87c6f0']
+  actual:   ['8eaa2701eb508fbea0239ef3f55f4fd4ddfe4890', 'a8e2fbdb8ff0d9eb424148ddb9dc907ae801ab94', 'e108598c7ca30a9574d37293a63f5f710b87c6f0']
 fetch left local branches, HEAD, index and worktree unchanged
   expected: True
   actual:   True
